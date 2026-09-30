@@ -55,19 +55,19 @@ keywords:
 license: "CC-BY-NC-4.0"
 license-url: "https://creativecommons.org/licenses/by-nc/4.0/"
 
-date-released: "2026-07-16"
+date-released: "2026-09-30"
 
 repository-code: "https://github.com/Luisbourguet/contested-liberalisms-mexico"
 
 identifiers:
-  - description: "Zenodo DOI — Accepted Author Manuscript deposit"
+  - description: "Zenodo concept DOI — resolves to the latest version of the AAM deposit"
     type: doi
-    value: "10.5281/zenodo.21386477"
+    value: "10.5281/zenodo.21388175"
   - description: "Author ORCID"
     type: url
     value: "https://orcid.org/0000-0002-4673-4486"
 
-version: "1.0.0"
+version: "1.0.1"
 
 # ─── PREFERRED CITATION (update when formally published) ──────────────────────
 preferred-citation:
@@ -84,7 +84,7 @@ preferred-citation:
       affiliation: "Universidad Complutense de Madrid (UCM)"
 
   journal: "INGURUAK — Revista Vasca de Sociología y Ciencia Política"
-  issn: "0214-791X"
+  issn: "2444-1317"
   year: 2026
 
   # ── Fill in when INGURUAK publishes the article ──
@@ -98,4 +98,4 @@ preferred-citation:
   notes: >
     Accepted for publication. Journal DOI, volume, issue and page numbers
     to be added upon formal publication. Deposited AAM available at:
-    https://doi.org/10.5281/zenodo.21386477
+    https://doi.org/10.5281/zenodo.21388175
