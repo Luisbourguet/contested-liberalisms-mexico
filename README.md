@@ -1,6 +1,7 @@
 # Contested Liberalisms in Mexico
 ## Popular Liberalism, the Fourth Transformation, and the Struggle over Constitutional Identity
 
+[![Journal DOI](https://img.shields.io/badge/Published-10.18543%2Finguruak.306-274060.svg)](https://doi.org/10.18543/inguruak.306)
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/Manuscript-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 [![Data: CC0](https://img.shields.io/badge/Data-CC0%201.0-brightgreen.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21388175.svg)](https://doi.org/10.5281/zenodo.21388175)
@@ -13,7 +14,7 @@
 
 **Author:** Luis Bourguet — [luisbour@ucm.es](mailto:luisbour@ucm.es)
 **Affiliations:** Universidad Complutense de Madrid (UCM) · Università di Torino, LabOnt — Center for Ontology · Hiroshima University, Laboratory of Complex Systems
-**Accepted (minor revisions):** INGURUAK — Revista Vasca de Sociología y Ciencia Política (e-ISSN: 2444-1317) · <http://inguruak.eus>
+**Published:** *Inguruak. Revista Vasca de Sociología y Ciencia Política*, 79 (2026): 147–173 · 26 December 2026 · DOI [10.18543/inguruak.306](https://doi.org/10.18543/inguruak.306) · open access · version of record licensed CC BY-NC-ND 4.0 (© UPV/EHU Press) · <https://inguruak.eus/index.php/inguruak/article/view/306>
 
 ---
 
@@ -36,11 +37,13 @@ Mexico's *Cuarta Transformación* (4T) is usually read as one instance of a glob
 ├── explorer.html                 ← interactive bilingual explorer (live-updating)
 ├── CITATION.cff                  ← how to cite
 ├── .zenodo.json                  ← Zenodo deposit metadata
-├── LICENSE                       ← CC BY-NC 4.0 (manuscript)
+├── LICENSE                       ← CC BY-NC 4.0 (accepted author manuscript)
 ├── LICENSE-data                  ← CC0 1.0 (data + protocol)
 │
 ├── manuscript/
-│   └── Bourguet_2026_Contested_Liberalisms_Mexico_AAM.pdf   ← Accepted Author Manuscript (v1.0.1, ISSN corrected)
+│   ├── Bourguet_2026_Contested_Liberalisms_Mexico_Inguruak_79.pdf  ← Version of Record, as published (Inguruak 79: 147–173), CC BY-NC-ND 4.0
+│   ├── LICENSE-VoR.txt                                             ← licence notice for the published PDF
+│   └── Bourguet_2026_Contested_Liberalisms_Mexico_AAM.pdf          ← Accepted Author Manuscript (v1.0.1, ISSN corrected)
 │
 ├── data/                         ← CC0 · structured, machine-readable
 │   ├── README.md
@@ -59,14 +62,13 @@ Mexico's *Cuarta Transformación* (4T) is usually read as one instance of a glob
     └── figure3_analytical_architecture.png
 ```
 
-## Two licenses, on purpose
+## Three licenses, on purpose
 
-- **Manuscript** (`/manuscript/`) → **CC BY-NC 4.0** (`LICENSE`)
+- **Version of Record** (`/manuscript/…_Inguruak_79.pdf`) → **CC BY-NC-ND 4.0**, © UPV/EHU Press — the journal's licence (`manuscript/LICENSE-VoR.txt`)
+- **Accepted Author Manuscript** (`/manuscript/…_AAM.pdf`) → **CC BY-NC 4.0** (`LICENSE`)
 - **Data and protocol** (`/data/`, `/protocol/`) → **CC0 1.0** (`LICENSE-data`)
 
 The permissive CC0 on the data layer is deliberate: it lets other researchers reapply the Constitutional Legitimacy Vector to new constitutional conflicts, and integrate the reform chronology into comparative datasets, without licensing friction — the standard FAIR recommendation for structured research data.
-
-> The license of the final **typeset** article (Version of Record) is governed by INGURUAK's editorial policy; consult <http://inguruak.eus>.
 
 ## How to reuse the instrument
 
@@ -77,12 +79,15 @@ The Constitutional Legitimacy Vector is designed to travel. To apply it to anoth
 
 ## Citation
 
-> Bourguet, Luis (2026). *Contested Liberalisms in Mexico: Popular Liberalism, the Fourth Transformation, and the Struggle over Constitutional Identity* [Accepted Author Manuscript, with FAIR data companion]. Zenodo. https://doi.org/10.5281/zenodo.21388175
+**Article (version of record):**
+> Bourguet, Luis (2026). «Contested Liberalisms in Mexico: Popular Liberalism, the Fourth Transformation, and the Struggle over Constitutional Identity», *Inguruak. Revista Vasca de Sociología y Ciencia Política*, 79, 147-173. https://doi.org/10.18543/inguruak.306
 
-Once published, cite the journal Version of Record (INGURUAK, e-ISSN 2444-1317) and reference this deposit for the data.
+**Data companion and archived manuscript (this repository / Zenodo):**
+> Bourguet, Luis (2026). *Contested Liberalisms in Mexico: Popular Liberalism, the Fourth Transformation, and the Struggle over Constitutional Identity* [Version of record, accepted author manuscript and FAIR data companion]. Zenodo. https://doi.org/10.5281/zenodo.21388175
 
 ## Notes and provenance
 
+- **v2.0.0 (30 December 2026):** adds the published version (Inguruak 79, 147–173, DOI 10.18543/inguruak.306, 26 December 2026) under the journal's CC BY-NC-ND 4.0 licence; the accepted author manuscript and the data companion are unchanged. The published version is also deposited as version 2.0 of the Zenodo record (concept DOI 10.5281/zenodo.21388175); the earlier Zenodo versions (v1.0.0 = 10.5281/zenodo.21388176, cited in the MSCA-PF 2026 proposal; v1.0.1 = 10.5281/zenodo.23055826) remain available.
 - **v1.0.1 (30 September 2026):** corrects the ISSN shown in the AAM cover note and in this repository's metadata — the earlier value 0214-791X is invalid; the correct identifiers are e-ISSN 2444-1317 (print ISSN 0214-7912). The earlier README and citation files also pointed to a neighbouring deposit's DOI; the canonical concept DOI for this work is 10.5281/zenodo.21388175.
 - Previously circulated as a working paper titled **"Contested Sovereignty"** at *Emergent Sovereignties* — the Fifth International Conference on Nationalism (<https://emergentsovereignties.net/en/abstract/>).
 - Primary legal sources (CPEUM, DOF decrees) are **linked, not mirrored**, so they always resolve to the canonical, current version.
@@ -90,4 +95,4 @@ Once published, cite the journal Version of Record (INGURUAK, e-ISSN 2444-1317) 
 
 ---
 
-*Repository maintained by the author. Data and protocol dedicated to the public domain (CC0 1.0); manuscript under CC BY-NC 4.0.*
+*Repository maintained by the author. Data and protocol dedicated to the public domain (CC0 1.0); accepted author manuscript under CC BY-NC 4.0; version of record under the journal's CC BY-NC-ND 4.0.*

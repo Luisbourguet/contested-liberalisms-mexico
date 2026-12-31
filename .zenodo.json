@@ -1,13 +1,9 @@
 {
   "title": "Contested Liberalisms in Mexico: Popular Liberalism, the Fourth Transformation, and the Struggle over Constitutional Identity",
-
-  "description": "<p>Mexico's <em>Cuarta Transformación</em> (4T) is usually read as one instance of a global illiberal turn. This article argues instead that the Mexican constitutional conflict is <strong>internal to the liberal-republican tradition</strong>: rival projects each claim the mantle of liberalism to define who counts as 'the people'. Drawing on scholarship on popular and plebeian liberalism in Spanish America, it shows that the 4T advances by appropriating a popular, Juarista liberalism against a proprietary one it codes as <em>neoporfirista</em>. Four frameworks — comparative law, legitimation theory, alterity and imagined communities — are applied to presidential discourse, three constitutional reforms and political cartoons, and synthesised through a <strong>Constitutional Legitimacy Vector (CLV)</strong>. The appropriation reconfigures who counts as 'the people' and why citizens obey, producing a structural decoupling resistant to procedural resolution. The case refines the theory of illiberalism: Latin American populism can operate through <strong>appropriation of the liberal lineage</strong>, not its negation.</p><p><strong>Version note:</strong> This is the <em>Accepted Author Manuscript (AAM)</em> — the peer-reviewed, author-accepted version prior to journal typesetting and copy-editing. Accepted for publication in <em>INGURUAK — Revista Vasca de Sociología y Ciencia Política</em> (e-ISSN: 2444-1317). A preliminary version of this work was previously circulated under the working title 'Contested Sovereignty'.</p><p><strong>Interactive explorer:</strong> A self-contained bilingual (EN/ES) HTML explorer is included (<em>explorer.html</em>) and hosted at https://luisbourguet.github.io/contested-liberalisms-mexico/explorer.html. It visualises the Constitutional Legitimacy Vector, the structural-decoupling diagnosis, and the reform chronology, reading the deposited data tables directly.</p>",
-
+  "description": "<p><strong>VERSION OF RECORD (v2.0, published 26 December 2026).</strong> This version holds the journal's published PDF, unmodified. Cite as: Bourguet, Luis (2026). «Contested Liberalisms in Mexico: Popular Liberalism, the Fourth Transformation, and the Struggle over Constitutional Identity», <em>Inguruak. Revista Vasca de Sociología y Ciencia Política</em>, 79, 147-173. https://doi.org/10.18543/inguruak.306 — open access, © UPV/EHU Press, licence Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0). The accepted author manuscript (CC BY-NC 4.0) remains available in the earlier versions of this record (v1.0.0: 10.5281/zenodo.21388176; v1.0.1: 10.5281/zenodo.23055826). The data companion (tables, protocol, interactive explorer) stays in the public domain (CC0 1.0).</p><p><strong>VERSIÓN PUBLICADA (v2.0, 26 de diciembre de 2026).</strong> Esta versión contiene el PDF publicado por la revista, sin modificar. Cítese: Bourguet, Luis (2026). «Contested Liberalisms in Mexico…», <em>Inguruak</em>, 79, 147-173. https://doi.org/10.18543/inguruak.306 — acceso abierto, © UPV/EHU Press, licencia CC BY-NC-ND 4.0. El manuscrito aceptado (CC BY-NC 4.0) sigue disponible en las versiones anteriores de este registro; los datos (CC0 1.0) se mantienen.</p><p>Mexico's <em>Cuarta Transformación</em> (4T) is usually read as one instance of a global illiberal turn. This article argues instead that the Mexican constitutional conflict is <strong>internal to the liberal-republican tradition</strong>: rival projects each claim the mantle of liberalism to define who counts as 'the people'. Drawing on scholarship on popular and plebeian liberalism in Spanish America, it shows that the 4T advances by appropriating a popular, Juarista liberalism against a proprietary one it codes as <em>neoporfirista</em>. Four frameworks — comparative law, legitimation theory, alterity and imagined communities — are applied to presidential discourse, three constitutional reforms and political cartoons, and synthesised through a <strong>Constitutional Legitimacy Vector (CLV)</strong>. The appropriation reconfigures who counts as 'the people' and why citizens obey, producing a structural decoupling resistant to procedural resolution. The case refines the theory of illiberalism: Latin American populism can operate through <strong>appropriation of the liberal lineage</strong>, not its negation.</p><p><strong>Interactive explorer:</strong> A self-contained bilingual (EN/ES) HTML explorer is included (<em>explorer.html</em>) and hosted at https://luisbourguet.github.io/contested-liberalisms-mexico/explorer.html. It visualises the Constitutional Legitimacy Vector, the structural-decoupling diagnosis, and the reform chronology, reading the deposited data tables directly.</p>",
   "upload_type": "publication",
   "publication_type": "article",
-
-  "version": "1.0.1",
-
+  "version": "2.0.0",
   "creators": [
     {
       "name": "Bourguet, Luis",
@@ -15,7 +11,6 @@
       "affiliation": "Universidad Complutense de Madrid (UCM); Università di Torino, LabOnt — Center for Ontology; Hiroshima University, Laboratory of Complex Systems"
     }
   ],
-
   "keywords": [
     "Popular Liberalism",
     "Plebeian Liberalism",
@@ -33,17 +28,19 @@
     "Comparative constitutional law",
     "Latin American politics"
   ],
-
-  "license": "CC-BY-NC-4.0",
+  "license": "CC-BY-NC-ND-4.0",
   "access_right": "open",
   "language": "eng",
-
   "journal_title": "INGURUAK — Revista Vasca de Sociología y Ciencia Política",
   "journal_issn": "2444-1317",
-
-  "notes": "Accepted Author Manuscript (AAM) plus a FAIR structured-data companion. The manuscript (/manuscript/) is licensed CC BY-NC 4.0; the analytical tables, machine-readable JSON, bibliography and premises/hypotheses protocol (/data/ and /protocol/) are dedicated to the public domain under CC0 1.0 to maximise reuse. This is the peer-reviewed version accepted for publication in INGURUAK (e-ISSN: 2444-1317; print ISSN: 0214-7912), prior to typesetting. Version 1.0.1 (30 September 2026) corrects the ISSN shown in the AAM cover note and in the deposit metadata (the earlier value 0214-791X is invalid). Previously circulated as a working paper under the title 'Contested Sovereignty' at the Emergent Sovereignties — Fifth International Conference on Nationalism. Deposited in accordance with the open access policy of INGURUAK. ORCID of corresponding author: 0000-0002-4673-4486.",
-
+  "notes": "Published in Inguruak 79 (2026), 147-173, DOI 10.18543/inguruak.306 (open access, CC BY-NC-ND 4.0, © UPV/EHU Press); received 7 April 2026, final version 7 July 2026, published 26 December 2026. Version 2.0 holds the journal's published PDF, unmodified. Earlier versions hold the accepted author manuscript (CC BY-NC 4.0): v1.0.0 (10.5281/zenodo.21388176, the version cited in the MSCA-PF 2026 proposal) and v1.0.1 (10.5281/zenodo.23055826, ISSN corrected). The analytical tables, machine-readable JSON, bibliography and premises/hypotheses protocol (/data/ and /protocol/) are dedicated to the public domain under CC0 1.0. Previously circulated as a working paper under the title 'Contested Sovereignty' at the Emergent Sovereignties — Fifth International Conference on Nationalism. ORCID of the author: 0000-0002-4673-4486.",
   "related_identifiers": [
+    {
+      "identifier": "10.18543/inguruak.306",
+      "relation": "isIdenticalTo",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
     {
       "identifier": "https://emergentsovereignties.net/en/abstract/",
       "relation": "isPreviousVersionOf",
@@ -62,8 +59,12 @@
       "scheme": "url"
     }
   ],
-
   "communities": [
-    {"identifier": "zenodo"}
-  ]
+    {
+      "identifier": "zenodo"
+    }
+  ],
+  "publication_date": "2026-12-26",
+  "journal_volume": "79",
+  "journal_pages": "147-173"
 }
