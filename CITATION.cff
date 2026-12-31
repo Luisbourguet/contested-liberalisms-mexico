@@ -65,6 +65,9 @@ identifiers:
   - description: "Zenodo concept DOI — resolves to the latest version of the deposit (version of record, accepted author manuscript and data companion)"
     type: doi
     value: "10.5281/zenodo.21388175"
+  - description: "Zenodo v2.0-VoR — the journal's published PDF (CC BY-NC-ND 4.0) with the data companion"
+    type: doi
+    value: "10.5281/zenodo.25823319"
   - description: "Zenodo v1.0.0 — accepted author manuscript and data companion (the version cited in the MSCA-PF 2026 proposal)"
     type: doi
     value: "10.5281/zenodo.21388176"
